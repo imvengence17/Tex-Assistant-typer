@@ -28,7 +28,7 @@ class LlamadartBackend implements LlmBackend {
   @override
   Future<String> getModelDirectory() async {
     final baseDir = await getApplicationSupportDirectory();
-    final dir = Directory('${baseDir.path}${Platform.pathSeparator}vox_pilot_llm');
+    final dir = Directory('${baseDir.path}${Platform.pathSeparator}tex_llm');
     if (!await dir.exists()) {
       await dir.create(recursive: true);
     }

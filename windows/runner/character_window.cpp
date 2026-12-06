@@ -7,7 +7,7 @@
 #include <cmath>
 
 namespace {
-constexpr wchar_t kCharacterClassName[] = L"VOXPILOT_CHARACTER_OVERLAY";
+constexpr wchar_t kCharacterClassName[] = L"TEX_CHARACTER_OVERLAY";
 constexpr UINT_PTR kAnimTimerId = 1;
 constexpr double kPi = 3.14159265358979323846;
 
@@ -67,7 +67,7 @@ void CharacterOverlayWindow::EnsureCreated() {
       WS_EX_LAYERED | WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE |
       (always_on_top_ ? WS_EX_TOPMOST : 0);
 
-  hwnd_ = CreateWindowExW(ex_style, kCharacterClassName, L"VoxPilot Companion",
+  hwnd_ = CreateWindowExW(ex_style, kCharacterClassName, L"Tex Companion",
                           WS_POPUP, start_x, start_y, canvas, canvas, nullptr,
                           nullptr, GetModuleHandle(nullptr), this);
 }

@@ -1,4 +1,4 @@
-package com.voxpilot.vox_pilot
+package com.tex.app
 
 import android.Manifest
 import android.content.Context
@@ -28,7 +28,7 @@ import java.util.Locale
  * System-wide Android Voice Keyboard (IME) that lets users dictate directly
  * into WhatsApp, YouTube, Chrome, and any other app's active text field.
  */
-class VoxPilotInputMethodService : InputMethodService() {
+class TexInputMethodService : InputMethodService() {
     private var speechRecognizer: SpeechRecognizer? = null
     private var isListening = false
     private var lastInsertedLength = 0
@@ -51,7 +51,7 @@ class VoxPilotInputMethodService : InputMethodService() {
         }
 
         val title = TextView(this).apply {
-            text = "VoxPilot Voice Keyboard"
+            text = "Tex Voice Keyboard"
             setTextColor(Color.parseColor("#38BDF8"))
             textSize = 13f
             setTypeface(null, Typeface.BOLD)
@@ -197,7 +197,7 @@ class VoxPilotInputMethodService : InputMethodService() {
             Manifest.permission.RECORD_AUDIO,
         ) == PackageManager.PERMISSION_GRANTED
         if (!granted) {
-            updateUi(listening = false, status = "Opening VoxPilot for Mic permission...")
+            updateUi(listening = false, status = "Opening Tex for Mic permission...")
             val launchIntent = Intent(this, MainActivity::class.java).apply {
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
             }

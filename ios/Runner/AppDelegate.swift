@@ -3,7 +3,7 @@ import UIKit
 
 @main
 @objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
-  private let channelName = "com.voxpilot/platform"
+  private let channelName = "com.tex/platform"
 
   private let allowedSchemes: [String: String] = [
     "chrome": "googlechrome://",

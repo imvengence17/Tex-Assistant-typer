@@ -18,9 +18,9 @@ import '../storage/postgres_sync_service.dart';
 import '../ui/home_screen.dart';
 import 'theme.dart';
 
-/// Root VoxPilot application widget with injectable services for testability.
-class VoxPilotApp extends StatefulWidget {
-  const VoxPilotApp({
+/// Root Tex application widget with injectable services for testability.
+class TexApp extends StatefulWidget {
+  const TexApp({
     super.key,
     this.recorderService,
     this.speechService,
@@ -56,10 +56,10 @@ class VoxPilotApp extends StatefulWidget {
   final bool initializeServices;
 
   @override
-  State<VoxPilotApp> createState() => _VoxPilotAppState();
+  State<TexApp> createState() => _TexAppState();
 }
 
-class _VoxPilotAppState extends State<VoxPilotApp> {
+class _TexAppState extends State<TexApp> {
   late final AppSettings _settings;
   late final AudioRecorderService _recorderService;
   late final WhisperSpeechService _speechService;
@@ -164,9 +164,9 @@ class _VoxPilotAppState extends State<VoxPilotApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'VoxPilot',
+      title: 'Tex',
       debugShowCheckedModeBanner: false,
-      theme: VoxPilotTheme.darkTheme(),
+      theme: TexTheme.darkTheme(),
       home: HomeScreen(
         recorderService: _recorderService,
         speechService: _speechService,

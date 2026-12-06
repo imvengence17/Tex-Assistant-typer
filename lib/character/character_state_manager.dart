@@ -12,7 +12,7 @@ import '../speech/speech_status.dart';
 import '../speech/whisper_speech_service.dart';
 import 'character_state.dart';
 
-/// Observes VoxPilot's audio, speech, AI, and connectivity services to drive
+/// Observes Tex's audio, speech, AI, and connectivity services to drive
 /// [CharacterState] transitions without embedding animation logic inside AI modules.
 class CharacterStateManager extends ChangeNotifier {
   CharacterStateManager({

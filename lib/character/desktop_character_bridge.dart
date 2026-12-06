@@ -24,7 +24,7 @@ class DesktopCharacterBridge {
         _onCharacterClicked = onCharacterClicked,
         _onCharacterToggleMic = onCharacterToggleMic,
         _onCharacterHover = onCharacterHover,
-        _channel = channel ?? const MethodChannel('com.voxpilot/character');
+        _channel = channel ?? const MethodChannel('com.tex/character');
 
   final CharacterStateManager _stateManager;
   final CharacterSettings _settings;

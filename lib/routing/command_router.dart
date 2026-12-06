@@ -75,7 +75,7 @@ class CommandRouter {
           intent: CommandIntent.unsupported,
           rawInput: trimmed,
           validationMessage:
-              '"$appName" is not in the VoxPilot allowed app list.',
+              '"$appName" is not in the Tex allowed app list.',
         );
       }
       return RoutedCommand(

@@ -1,21 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vox_pilot/ai/local_llm_service.dart';
-import 'package:vox_pilot/app/vox_pilot_app.dart';
-import 'package:vox_pilot/audio/audio_recorder_service.dart';
-import 'package:vox_pilot/audio/recording_models.dart';
-import 'package:vox_pilot/character/character_settings.dart';
-import 'package:vox_pilot/character/character_state.dart';
-import 'package:vox_pilot/character/character_voice_service.dart';
-import 'package:vox_pilot/platform/browser_workflow_service.dart';
-import 'package:vox_pilot/platform/clipboard_share_service.dart';
-import 'package:vox_pilot/platform/connectivity_service.dart';
-import 'package:vox_pilot/platform/permission_service.dart';
-import 'package:vox_pilot/settings/app_settings.dart';
-import 'package:vox_pilot/speech/speech_status.dart';
-import 'package:vox_pilot/speech/whisper_speech_service.dart';
-import 'package:vox_pilot/storage/history_models.dart';
-import 'package:vox_pilot/storage/local_database_service.dart';
+import 'package:tex/ai/local_llm_service.dart';
+import 'package:tex/app/tex_app.dart';
+import 'package:tex/audio/audio_recorder_service.dart';
+import 'package:tex/audio/recording_models.dart';
+import 'package:tex/character/character_settings.dart';
+import 'package:tex/character/character_state.dart';
+import 'package:tex/character/character_voice_service.dart';
+import 'package:tex/platform/browser_workflow_service.dart';
+import 'package:tex/platform/clipboard_share_service.dart';
+import 'package:tex/platform/connectivity_service.dart';
+import 'package:tex/platform/permission_service.dart';
+import 'package:tex/settings/app_settings.dart';
+import 'package:tex/speech/speech_status.dart';
+import 'package:tex/speech/whisper_speech_service.dart';
+import 'package:tex/storage/history_models.dart';
+import 'package:tex/storage/local_database_service.dart';
 import 'package:whisper_ggml/whisper_ggml.dart';
 
 class _FakePermissionService extends PermissionService {
@@ -142,7 +142,7 @@ class _FakeLlmBackend implements LlmBackend {
     required String systemPrompt,
     required String userPrompt,
   }) async* {
-    yield 'Hello VoxPilot.';
+    yield 'Hello Tex.';
   }
 
   @override
@@ -167,7 +167,7 @@ void main() {
       backend: _FakeLlmBackend(hasModel: hasLlmModel),
     );
     final charSettings = CharacterSettings()..setAnimationSpeed(0.0);
-    return VoxPilotApp(
+    return TexApp(
       recorderService: recorderService,
       speechService: speechService,
       llmService: llmService,
@@ -193,7 +193,7 @@ void main() {
     await tester.pumpWidget(buildTestApp(clipboard: clipboard));
     await tester.pumpAndSettle();
 
-    expect(find.text('VoxPilot'), findsOneWidget);
+    expect(find.text('Tex'), findsOneWidget);
     expect(find.text('Dictation Mode'), findsOneWidget);
     expect(find.text('Assistant Mode'), findsOneWidget);
     expect(find.text('Record'), findsOneWidget);
@@ -206,14 +206,14 @@ void main() {
       findsOneWidget,
     );
 
-    await tester.enterText(find.byType(TextField), 'Hello VoxPilot');
+    await tester.enterText(find.byType(TextField), 'Hello Tex');
     await tester.pumpAndSettle();
 
     await tester.ensureVisible(find.text('Copy'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Copy'));
     await tester.pumpAndSettle();
-    expect(clipboard.lastCopied, 'Hello VoxPilot');
+    expect(clipboard.lastCopied, 'Hello Tex');
   });
 
   testWidgets('runs local AI Correct preview and applies result on desktop', (
@@ -229,14 +229,14 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    await tester.enterText(find.byType(TextField), 'helo voxpilot');
+    await tester.enterText(find.byType(TextField), 'helo tex');
     await tester.pumpAndSettle();
 
     await tester.tap(find.text('Correct'));
     await tester.pumpAndSettle();
 
     expect(find.text('AI Preview • Correct Grammar & Spelling'), findsOneWidget);
-    expect(find.text('Hello VoxPilot.'), findsOneWidget);
+    expect(find.text('Hello Tex.'), findsOneWidget);
 
     await tester.ensureVisible(find.text('Apply to Output'));
     await tester.pumpAndSettle();
@@ -244,7 +244,7 @@ void main() {
     await tester.pumpAndSettle();
 
     final field = tester.widget<TextField>(find.byType(TextField));
-    expect(field.controller?.text, 'Hello VoxPilot.');
+    expect(field.controller?.text, 'Hello Tex.');
 
     await tester.tap(find.text('Ask AI'));
     await tester.pumpAndSettle();

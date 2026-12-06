@@ -35,7 +35,7 @@ import 'widgets/speech_model_sheet.dart';
 import 'widgets/status_bar.dart';
 import 'widgets/transcript_panel.dart';
 
-/// Main responsive workspace for VoxPilot.
+/// Main responsive workspace for Tex.
 class HomeScreen extends StatefulWidget {
   const HomeScreen({
     super.key,

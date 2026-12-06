@@ -67,7 +67,7 @@ class TranscriptPanel extends StatelessWidget {
                           '${value.text.length} chars',
                           style: const TextStyle(
                             fontSize: 12,
-                            color: VoxPilotTheme.textSecondary,
+                            color: TexTheme.textSecondary,
                           ),
                         ),
                         if (hasText) ...[
@@ -90,9 +90,9 @@ class TranscriptPanel extends StatelessWidget {
             Container(
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
-                color: VoxPilotTheme.surfaceElevated,
+                color: TexTheme.surfaceElevated,
                 borderRadius: BorderRadius.circular(12),
-                border: Border.all(color: VoxPilotTheme.border),
+                border: Border.all(color: TexTheme.border),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -102,7 +102,7 @@ class TranscriptPanel extends StatelessWidget {
                       const Icon(
                         Icons.subtitles_outlined,
                         size: 16,
-                        color: VoxPilotTheme.accent,
+                        color: TexTheme.accent,
                       ),
                       const SizedBox(width: 8),
                       const Expanded(
@@ -144,7 +144,7 @@ class TranscriptPanel extends StatelessWidget {
                       'Transcribing locally with ${speechStatus.preset.displayName} (${speechStatus.progressPercent}%)...',
                       style: const TextStyle(
                         fontSize: 12,
-                        color: VoxPilotTheme.textSecondary,
+                        color: TexTheme.textSecondary,
                       ),
                     ),
                   ] else if (rawTranscript.isNotEmpty) ...[
@@ -185,7 +185,7 @@ class TranscriptPanel extends StatelessWidget {
                               : 'Latest clip (${latestClip!.formattedDuration}, ${latestClip!.formattedSize}) ready. Tap "Transcribe" to run local Whisper.'),
                       style: const TextStyle(
                         fontSize: 12.5,
-                        color: VoxPilotTheme.textSecondary,
+                        color: TexTheme.textSecondary,
                       ),
                     ),
                   ],
@@ -195,7 +195,7 @@ class TranscriptPanel extends StatelessWidget {
                       speechStatus.errorMessage!,
                       style: const TextStyle(
                         fontSize: 12,
-                        color: VoxPilotTheme.recordingRed,
+                        color: TexTheme.recordingRed,
                       ),
                     ),
                   ],

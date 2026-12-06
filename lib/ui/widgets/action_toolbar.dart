@@ -129,9 +129,9 @@ class ActionToolbar extends StatelessWidget {
                   icon: const Icon(Icons.input_rounded, size: 16),
                   label: const Text('Insert (Desktop)'),
                   style: OutlinedButton.styleFrom(
-                    foregroundColor: VoxPilotTheme.textSecondary,
+                    foregroundColor: TexTheme.textSecondary,
                     disabledForegroundColor:
-                        VoxPilotTheme.textSecondary.withValues(alpha: 0.6),
+                        TexTheme.textSecondary.withValues(alpha: 0.6),
                   ),
                 ),
               ),

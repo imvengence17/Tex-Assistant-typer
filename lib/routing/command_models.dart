@@ -1,6 +1,6 @@
 import '../ai/prompt_manager.dart';
 
-/// All validated command categories supported by VoxPilot's router.
+/// All validated command categories supported by Tex's router.
 enum CommandIntent {
   dictation('Dictation'),
   correction('Correction'),
@@ -17,7 +17,7 @@ enum CommandIntent {
   final String label;
 }
 
-/// Restricted allowlist of applications/services VoxPilot is permitted to open.
+/// Restricted allowlist of applications/services Tex is permitted to open.
 enum AllowedAppTarget {
   chrome(
     id: 'chrome',

@@ -1,8 +1,8 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vox_pilot/speech/speech_status.dart';
-import 'package:vox_pilot/speech/whisper_speech_service.dart';
+import 'package:tex/speech/speech_status.dart';
+import 'package:tex/speech/whisper_speech_service.dart';
 import 'package:whisper_ggml/whisper_ggml.dart';
 
 class _FakeWhisperBackend implements WhisperBackend {
@@ -46,7 +46,7 @@ void main() {
   late WhisperSpeechService service;
 
   setUp(() async {
-    tempDir = await Directory.systemTemp.createTemp('vox_pilot_speech_test_');
+    tempDir = await Directory.systemTemp.createTemp('tex_speech_test_');
     backend = _FakeWhisperBackend(tempDir);
     service = WhisperSpeechService(backend: backend);
   });

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-/// Modern dark theme tokens for VoxPilot across desktop and mobile.
-class VoxPilotTheme {
+/// Modern dark theme tokens for Tex across desktop and mobile.
+class TexTheme {
   static const Color background = Color(0xFF0B0F17);
   static const Color surface = Color(0xFF131A26);
   static const Color surfaceElevated = Color(0xFF1B2434);

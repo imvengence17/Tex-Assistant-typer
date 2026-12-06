@@ -1,4 +1,4 @@
-package com.voxpilot.vox_pilot
+package com.tex.app
 
 import android.content.Context
 import android.content.Intent
@@ -9,7 +9,7 @@ import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 
 class MainActivity : FlutterActivity() {
-    private val channelName = "com.voxpilot/platform"
+    private val channelName = "com.tex/platform"
 
     private val allowedPackages: Map<String, List<String>> = mapOf(
         "chrome" to listOf("com.android.chrome"),
@@ -49,7 +49,7 @@ class MainActivity : FlutterActivity() {
                     imm.showInputMethodPicker()
                     result.success(true)
                 }
-                "isVoxPilotImeEnabled" -> {
+                "isTexImeEnabled" -> {
                     val imm = getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager
                     val enabled = imm.enabledInputMethodList.any {
                         it.packageName == packageName

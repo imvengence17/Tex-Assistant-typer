@@ -123,7 +123,7 @@ class _CharacterAvatarOverlayState extends State<CharacterAvatarOverlay>
                     ? Icons.volume_off_rounded
                     : Icons.volume_up_rounded,
                 size: 18,
-                color: VoxPilotTheme.accent,
+                color: TexTheme.accent,
               ),
               const SizedBox(width: 8),
               Text(
@@ -142,8 +142,8 @@ class _CharacterAvatarOverlayState extends State<CharacterAvatarOverlay>
                 widget.isRecording ? Icons.stop_rounded : Icons.mic_rounded,
                 size: 18,
                 color: widget.isRecording
-                    ? VoxPilotTheme.recordingRed
-                    : VoxPilotTheme.accent,
+                    ? TexTheme.recordingRed
+                    : TexTheme.accent,
               ),
               const SizedBox(width: 8),
               Text(widget.isRecording ? 'Stop Recording' : 'Start Mic'),
@@ -408,11 +408,11 @@ class _CharacterVisual extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final indicatorColor = switch (state) {
-      CharacterState.listening => VoxPilotTheme.recordingRed,
-      CharacterState.processing || CharacterState.thinking => VoxPilotTheme.accent,
-      CharacterState.answering => VoxPilotTheme.successGreen,
-      CharacterState.error => VoxPilotTheme.recordingRed,
-      CharacterState.offline => VoxPilotTheme.warningAmber,
+      CharacterState.listening => TexTheme.recordingRed,
+      CharacterState.processing || CharacterState.thinking => TexTheme.accent,
+      CharacterState.answering => TexTheme.successGreen,
+      CharacterState.error => TexTheme.recordingRed,
+      CharacterState.offline => TexTheme.warningAmber,
       CharacterState.idle => Colors.transparent,
     };
 
@@ -433,7 +433,7 @@ class _CharacterVisual extends StatelessWidget {
                 shape: BoxShape.circle,
                 boxShadow: [
                   BoxShadow(
-                    color: VoxPilotTheme.accent.withValues(
+                    color: TexTheme.accent.withValues(
                       alpha: 0.25 + speechLevel * 0.35,
                     ),
                     blurRadius: 18 + speechLevel * 12,
@@ -472,7 +472,7 @@ class _CharacterVisual extends StatelessWidget {
                   color: indicatorColor,
                   shape: BoxShape.circle,
                   border: Border.all(
-                    color: VoxPilotTheme.background,
+                    color: TexTheme.background,
                     width: 2,
                   ),
                 ),
@@ -498,14 +498,14 @@ class _CharacterVisual extends StatelessWidget {
               child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
                 decoration: BoxDecoration(
-                  color: VoxPilotTheme.surface.withValues(alpha: 0.9),
+                  color: TexTheme.surface.withValues(alpha: 0.9),
                   borderRadius: BorderRadius.circular(999),
-                  border: Border.all(color: VoxPilotTheme.warningAmber),
+                  border: Border.all(color: TexTheme.warningAmber),
                 ),
                 child: const Icon(
                   Icons.wifi_off_rounded,
                   size: 11,
-                  color: VoxPilotTheme.warningAmber,
+                  color: TexTheme.warningAmber,
                 ),
               ),
             ),
@@ -531,17 +531,17 @@ class _NeutralPlaceholder extends StatelessWidget {
       height: size * 0.78,
       decoration: BoxDecoration(
         shape: BoxShape.circle,
-        color: VoxPilotTheme.surfaceElevated.withValues(alpha: 0.92),
+        color: TexTheme.surfaceElevated.withValues(alpha: 0.92),
         border: Border.all(
           color: ringColor == Colors.transparent
-              ? VoxPilotTheme.accent.withValues(alpha: 0.7)
+              ? TexTheme.accent.withValues(alpha: 0.7)
               : ringColor,
           width: 2.5,
         ),
         boxShadow: [
           BoxShadow(
             color: (ringColor == Colors.transparent
-                    ? VoxPilotTheme.accent
+                    ? TexTheme.accent
                     : ringColor)
                 .withValues(alpha: 0.28),
             blurRadius: 16,
@@ -551,7 +551,7 @@ class _NeutralPlaceholder extends StatelessWidget {
       child: Icon(
         Icons.graphic_eq_rounded,
         size: size * 0.34,
-        color: VoxPilotTheme.accent,
+        color: TexTheme.accent,
       ),
     );
   }

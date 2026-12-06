@@ -45,7 +45,7 @@ class PostgresConfig {
     this.enabled = false,
     this.host = 'localhost',
     this.port = 5432,
-    this.database = 'voxpilot',
+    this.database = 'tex',
     this.username = 'postgres',
     this.useSsl = false,
   });

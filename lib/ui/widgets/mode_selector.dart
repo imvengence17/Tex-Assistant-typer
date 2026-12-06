@@ -47,7 +47,7 @@ class ModeSelector extends StatelessWidget {
               selectedMode.description,
               style: const TextStyle(
                 fontSize: 12.5,
-                color: VoxPilotTheme.textSecondary,
+                color: TexTheme.textSecondary,
               ),
             ),
           ],

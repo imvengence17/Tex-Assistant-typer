@@ -6,7 +6,7 @@ import '../audio/recording_models.dart';
 
 /// Manages local-only WAV recordings stored inside the app's private directory.
 class LocalRecordingStore {
-  static const String _folderName = 'vox_pilot_recordings';
+  static const String _folderName = 'tex_recordings';
 
   Future<Directory> getRecordingsDirectory() async {
     final baseDir = await getApplicationDocumentsDirectory();
@@ -20,7 +20,7 @@ class LocalRecordingStore {
   Future<String> createNewRecordingPath() async {
     final dir = await getRecordingsDirectory();
     final timestamp = DateTime.now().millisecondsSinceEpoch;
-    return '${dir.path}${Platform.pathSeparator}voxpilot_$timestamp.wav';
+    return '${dir.path}${Platform.pathSeparator}tex_$timestamp.wav';
   }
 
   Future<void> deleteClip(AudioRecordingClip clip) async {

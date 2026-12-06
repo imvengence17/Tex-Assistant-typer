@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vox_pilot/audio/recording_models.dart';
-import 'package:vox_pilot/settings/app_settings.dart';
+import 'package:tex/audio/recording_models.dart';
+import 'package:tex/settings/app_settings.dart';
 
 void main() {
   group('AudioRecordingClip', () {

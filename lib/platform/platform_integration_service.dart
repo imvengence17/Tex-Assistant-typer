@@ -13,7 +13,7 @@ class PlatformIntegrationService {
     MethodChannel? channel,
   })  : _browserWorkflowService =
             browserWorkflowService ?? BrowserWorkflowService(),
-        _channel = channel ?? const MethodChannel('com.voxpilot/platform');
+        _channel = channel ?? const MethodChannel('com.tex/platform');
 
   final BrowserWorkflowService _browserWorkflowService;
   final MethodChannel _channel;
@@ -87,7 +87,7 @@ class PlatformIntegrationService {
   }
 
   /// Opens Android's On-Screen Keyboard settings so the user can enable
-  /// VoxPilot Voice Keyboard.
+  /// Tex Voice Keyboard.
   Future<bool> openInputMethodSettings() async {
     if (kIsWeb || !Platform.isAndroid) return false;
     try {
@@ -113,11 +113,11 @@ class PlatformIntegrationService {
     }
   }
 
-  /// Returns true on Android if VoxPilot Voice Keyboard is enabled in system settings.
-  Future<bool> isVoxPilotImeEnabled() async {
+  /// Returns true on Android if Tex Voice Keyboard is enabled in system settings.
+  Future<bool> isTexImeEnabled() async {
     if (kIsWeb || !Platform.isAndroid) return false;
     try {
-      final ok = await _channel.invokeMethod<bool>('isVoxPilotImeEnabled');
+      final ok = await _channel.invokeMethod<bool>('isTexImeEnabled');
       return ok == true;
     } on PlatformException {
       return false;

@@ -89,13 +89,13 @@ BEGIN
     BEGIN
         BLOCK "040904e4"
         BEGIN
-            VALUE "CompanyName", "com.voxpilot" "\0"
-            VALUE "FileDescription", "vox_pilot" "\0"
+            VALUE "CompanyName", "com.tex" "\0"
+            VALUE "FileDescription", "tex" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "vox_pilot" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2026 com.voxpilot. All rights reserved." "\0"
-            VALUE "OriginalFilename", "vox_pilot.exe" "\0"
-            VALUE "ProductName", "vox_pilot" "\0"
+            VALUE "InternalName", "tex" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 com.tex. All rights reserved." "\0"
+            VALUE "OriginalFilename", "tex.exe" "\0"
+            VALUE "ProductName", "tex" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

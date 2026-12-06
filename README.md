@@ -1,6 +1,6 @@
-# VoxPilot — Cross-Platform Offline-First AI Voice Assistant
+# Tex — Cross-Platform Offline-First AI Voice Assistant
 
-VoxPilot is a local-first, cross-platform voice-powered AI assistant built with **Flutter** and **Dart** for **Windows**, **Android**, and **iOS** (unsigned iOS source ready for macOS/Xcode signing).
+Tex is a local-first, cross-platform voice-powered AI assistant built with **Flutter** and **Dart** for **Windows**, **Android**, and **iOS** (unsigned iOS source ready for macOS/Xcode signing).
 
 ---
 

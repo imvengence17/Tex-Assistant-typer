@@ -59,8 +59,8 @@ class RecordControls extends StatelessWidget {
                     fontFeatures: const [FontFeature.tabularFigures()],
                     fontWeight: FontWeight.w600,
                     color: isRecording
-                        ? VoxPilotTheme.recordingRed
-                        : VoxPilotTheme.textSecondary,
+                        ? TexTheme.recordingRed
+                        : TexTheme.textSecondary,
                   ),
                 ),
               ],
@@ -71,11 +71,11 @@ class RecordControls extends StatelessWidget {
               child: LinearProgressIndicator(
                 value: isRecording ? normalizedLevel.clamp(0.05, 1.0) : 0.0,
                 minHeight: 8,
-                backgroundColor: VoxPilotTheme.surfaceElevated,
+                backgroundColor: TexTheme.surfaceElevated,
                 valueColor: AlwaysStoppedAnimation<Color>(
                   isRecording
-                      ? VoxPilotTheme.recordingRed
-                      : VoxPilotTheme.accent,
+                      ? TexTheme.recordingRed
+                      : TexTheme.accent,
                 ),
               ),
             ),
@@ -87,8 +87,8 @@ class RecordControls extends StatelessWidget {
                   onPressed: onRecordOrStop,
                   style: FilledButton.styleFrom(
                     backgroundColor: isActive
-                        ? VoxPilotTheme.recordingRed
-                        : VoxPilotTheme.accent,
+                        ? TexTheme.recordingRed
+                        : TexTheme.accent,
                     foregroundColor: Colors.white,
                     padding: const EdgeInsets.symmetric(
                       horizontal: 24,
@@ -136,17 +136,17 @@ class RecordControls extends StatelessWidget {
               Container(
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
-                  color: VoxPilotTheme.surfaceElevated,
+                  color: TexTheme.surfaceElevated,
                   borderRadius: BorderRadius.circular(12),
                   border: Border.all(
-                    color: VoxPilotTheme.warningAmber.withValues(alpha: 0.45),
+                    color: TexTheme.warningAmber.withValues(alpha: 0.45),
                   ),
                 ),
                 child: Row(
                   children: [
                     const Icon(
                       Icons.warning_amber_rounded,
-                      color: VoxPilotTheme.warningAmber,
+                      color: TexTheme.warningAmber,
                       size: 20,
                     ),
                     const SizedBox(width: 10),
@@ -180,7 +180,7 @@ class RecordControls extends StatelessWidget {
                 errorMessage!,
                 style: const TextStyle(
                   fontSize: 12.5,
-                  color: VoxPilotTheme.recordingRed,
+                  color: TexTheme.recordingRed,
                 ),
               ),
             ],

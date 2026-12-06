@@ -52,27 +52,27 @@ class VoxStatusBar extends StatelessWidget {
   Widget build(BuildContext context) {
     final effectiveOnline = isDeviceOnline && !offlineOnlyMode;
     final speechColor = switch (speechStatus.state) {
-      SpeechEngineState.ready => VoxPilotTheme.successGreen,
+      SpeechEngineState.ready => TexTheme.successGreen,
       SpeechEngineState.downloading ||
-      SpeechEngineState.transcribing => VoxPilotTheme.accent,
-      SpeechEngineState.error => VoxPilotTheme.recordingRed,
-      _ => VoxPilotTheme.warningAmber,
+      SpeechEngineState.transcribing => TexTheme.accent,
+      SpeechEngineState.error => TexTheme.recordingRed,
+      _ => TexTheme.warningAmber,
     };
 
     final llmColor = switch (aiStatus.state) {
-      LocalLlmState.ready => VoxPilotTheme.successGreen,
+      LocalLlmState.ready => TexTheme.successGreen,
       LocalLlmState.downloading ||
       LocalLlmState.loading ||
-      LocalLlmState.generating => VoxPilotTheme.accent,
-      LocalLlmState.error => VoxPilotTheme.recordingRed,
-      _ => VoxPilotTheme.warningAmber,
+      LocalLlmState.generating => TexTheme.accent,
+      LocalLlmState.error => TexTheme.recordingRed,
+      _ => TexTheme.warningAmber,
     };
 
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
       decoration: const BoxDecoration(
-        color: VoxPilotTheme.surface,
-        border: Border(bottom: BorderSide(color: VoxPilotTheme.border)),
+        color: TexTheme.surface,
+        border: Border(bottom: BorderSide(color: TexTheme.border)),
       ),
       child: Wrap(
         spacing: 8,
@@ -85,12 +85,12 @@ class VoxStatusBar extends StatelessWidget {
             children: [
               const Icon(
                 Icons.graphic_eq_rounded,
-                color: VoxPilotTheme.accent,
+                color: TexTheme.accent,
                 size: 22,
               ),
               const SizedBox(width: 8),
               const Text(
-                'VoxPilot',
+                'Tex',
                 style: TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.w700,
@@ -101,7 +101,7 @@ class VoxStatusBar extends StatelessWidget {
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                 decoration: BoxDecoration(
-                  color: VoxPilotTheme.accentSoft,
+                  color: TexTheme.accentSoft,
                   borderRadius: BorderRadius.circular(999),
                 ),
                 child: const Text(
@@ -109,7 +109,7 @@ class VoxStatusBar extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 11,
                     fontWeight: FontWeight.w600,
-                    color: VoxPilotTheme.accent,
+                    color: TexTheme.accent,
                   ),
                 ),
               ),
@@ -126,8 +126,8 @@ class VoxStatusBar extends StatelessWidget {
                     ? 'Offline-Only'
                     : (isDeviceOnline ? 'Online (Local-First)' : 'Offline'),
                 color: effectiveOnline
-                    ? VoxPilotTheme.successGreen
-                    : VoxPilotTheme.textSecondary,
+                    ? TexTheme.successGreen
+                    : TexTheme.textSecondary,
               ),
               InkWell(
                 onTap: onMicStatusTap,
@@ -142,10 +142,10 @@ class VoxStatusBar extends StatelessWidget {
                       ? 'Recording'
                       : permissionState.label,
                   color: recordingState == RecordingState.recording
-                      ? VoxPilotTheme.recordingRed
+                      ? TexTheme.recordingRed
                       : (permissionState.isGranted
-                          ? VoxPilotTheme.successGreen
-                          : VoxPilotTheme.warningAmber),
+                          ? TexTheme.successGreen
+                          : TexTheme.warningAmber),
                 ),
               ),
               InkWell(
@@ -183,7 +183,7 @@ class VoxStatusBar extends StatelessWidget {
                         ? Icons.open_in_full_rounded
                         : Icons.close_fullscreen_rounded,
                     size: 19,
-                    color: isCompactMode ? VoxPilotTheme.accent : null,
+                    color: isCompactMode ? TexTheme.accent : null,
                   ),
                 ),
                 IconButton(
@@ -194,7 +194,7 @@ class VoxStatusBar extends StatelessWidget {
                         ? Icons.push_pin_rounded
                         : Icons.push_pin_outlined,
                     size: 19,
-                    color: isAlwaysOnTop ? VoxPilotTheme.accent : null,
+                    color: isAlwaysOnTop ? TexTheme.accent : null,
                   ),
                 ),
               ],
@@ -241,9 +241,9 @@ class _StatusPill extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
       decoration: BoxDecoration(
-        color: VoxPilotTheme.surfaceElevated,
+        color: TexTheme.surfaceElevated,
         borderRadius: BorderRadius.circular(999),
-        border: Border.all(color: VoxPilotTheme.border),
+        border: Border.all(color: TexTheme.border),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,

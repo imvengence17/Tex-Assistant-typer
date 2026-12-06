@@ -100,7 +100,7 @@ class _RecordingsSheetState extends State<RecordingsSheet> {
                   'Stored locally on device only',
                   style: TextStyle(
                     fontSize: 12.5,
-                    color: VoxPilotTheme.textSecondary,
+                    color: TexTheme.textSecondary,
                   ),
                 ),
                 if (clips.isNotEmpty)
@@ -108,12 +108,12 @@ class _RecordingsSheetState extends State<RecordingsSheet> {
                     onPressed: () => widget.recorderService.clearAllClips(),
                     icon: const Icon(
                       Icons.delete_sweep_rounded,
-                      color: VoxPilotTheme.recordingRed,
+                      color: TexTheme.recordingRed,
                       size: 18,
                     ),
                     label: const Text(
                       'Delete All',
-                      style: TextStyle(color: VoxPilotTheme.recordingRed),
+                      style: TextStyle(color: TexTheme.recordingRed),
                     ),
                   ),
               ],
@@ -124,7 +124,7 @@ class _RecordingsSheetState extends State<RecordingsSheet> {
                 child: Center(
                   child: Text(
                     'No local recordings yet.',
-                    style: TextStyle(color: VoxPilotTheme.textSecondary),
+                    style: TextStyle(color: TexTheme.textSecondary),
                   ),
                 ),
               )
@@ -143,7 +143,7 @@ class _RecordingsSheetState extends State<RecordingsSheet> {
                       contentPadding: EdgeInsets.zero,
                       leading: const Icon(
                         Icons.audiotrack_rounded,
-                        color: VoxPilotTheme.accent,
+                        color: TexTheme.accent,
                       ),
                       title: Text(
                         'Clip at $time (${clip.formattedDuration})',
@@ -153,7 +153,7 @@ class _RecordingsSheetState extends State<RecordingsSheet> {
                         '${clip.formattedSize} • 16 kHz mono WAV',
                         style: const TextStyle(
                           fontSize: 12,
-                          color: VoxPilotTheme.textSecondary,
+                          color: TexTheme.textSecondary,
                         ),
                       ),
                       trailing: Row(
@@ -168,7 +168,7 @@ class _RecordingsSheetState extends State<RecordingsSheet> {
                               },
                               icon: const Icon(
                                 Icons.subtitles_outlined,
-                                color: VoxPilotTheme.accent,
+                                color: TexTheme.accent,
                               ),
                             ),
                           IconButton(
@@ -177,7 +177,7 @@ class _RecordingsSheetState extends State<RecordingsSheet> {
                                 widget.recorderService.deleteClip(clip),
                             icon: const Icon(
                               Icons.delete_outline_rounded,
-                              color: VoxPilotTheme.textSecondary,
+                              color: TexTheme.textSecondary,
                             ),
                           ),
                         ],
@@ -222,7 +222,7 @@ class _RecordingsSheetState extends State<RecordingsSheet> {
                 'Opt-in local SQLite history',
                 style: TextStyle(
                   fontSize: 12.5,
-                  color: VoxPilotTheme.textSecondary,
+                  color: TexTheme.textSecondary,
                 ),
               ),
             if (_history.isNotEmpty)
@@ -233,12 +233,12 @@ class _RecordingsSheetState extends State<RecordingsSheet> {
                 },
                 icon: const Icon(
                   Icons.delete_sweep_rounded,
-                  color: VoxPilotTheme.recordingRed,
+                  color: TexTheme.recordingRed,
                   size: 18,
                 ),
                 label: const Text(
                   'Clear History',
-                  style: TextStyle(color: VoxPilotTheme.recordingRed),
+                  style: TextStyle(color: TexTheme.recordingRed),
                 ),
               ),
           ],
@@ -250,7 +250,7 @@ class _RecordingsSheetState extends State<RecordingsSheet> {
               child: Text(
                 'No saved text history (enable in Settings if desired).',
                 textAlign: TextAlign.center,
-                style: TextStyle(color: VoxPilotTheme.textSecondary),
+                style: TextStyle(color: TexTheme.textSecondary),
               ),
             ),
           )
@@ -272,7 +272,7 @@ class _RecordingsSheetState extends State<RecordingsSheet> {
                     '${item.mode} • ${item.intent}',
                     style: const TextStyle(
                       fontSize: 12,
-                      color: VoxPilotTheme.textSecondary,
+                      color: TexTheme.textSecondary,
                     ),
                   ),
                   onTap: () {
@@ -287,7 +287,7 @@ class _RecordingsSheetState extends State<RecordingsSheet> {
                     },
                     icon: const Icon(
                       Icons.delete_outline_rounded,
-                      color: VoxPilotTheme.textSecondary,
+                      color: TexTheme.textSecondary,
                     ),
                   ),
                 );

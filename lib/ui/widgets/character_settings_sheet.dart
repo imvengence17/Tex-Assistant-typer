@@ -72,7 +72,7 @@ class _CharacterSettingsSheetState extends State<CharacterSettingsSheet> {
                     'thinking, answering, error) and replaceable assets in assets/character/.',
                     style: TextStyle(
                       fontSize: 12.5,
-                      color: VoxPilotTheme.textSecondary,
+                      color: TexTheme.textSecondary,
                     ),
                   ),
                   const SizedBox(height: 12),
@@ -104,9 +104,9 @@ class _CharacterSettingsSheetState extends State<CharacterSettingsSheet> {
                       margin: const EdgeInsets.only(bottom: 8),
                       padding: const EdgeInsets.all(10),
                       decoration: BoxDecoration(
-                        color: VoxPilotTheme.surfaceElevated,
+                        color: TexTheme.surfaceElevated,
                         borderRadius: BorderRadius.circular(10),
-                        border: Border.all(color: VoxPilotTheme.border),
+                        border: Border.all(color: TexTheme.border),
                       ),
                       child: const Text(
                         'Android: In-app floating character is always active. '
@@ -114,7 +114,7 @@ class _CharacterSettingsSheetState extends State<CharacterSettingsSheet> {
                         'SYSTEM_ALERT_WINDOW permission and battery exemption.',
                         style: TextStyle(
                           fontSize: 12,
-                          color: VoxPilotTheme.textSecondary,
+                          color: TexTheme.textSecondary,
                         ),
                       ),
                     ),

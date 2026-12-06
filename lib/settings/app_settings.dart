@@ -50,7 +50,7 @@ class AppSettings extends ChangeNotifier {
       enabled: _parseBool(map['pg_enabled'], fallback: false),
       host: map['pg_host'] ?? 'localhost',
       port: int.tryParse(map['pg_port'] ?? '') ?? 5432,
-      database: map['pg_database'] ?? 'voxpilot',
+      database: map['pg_database'] ?? 'tex',
       username: map['pg_username'] ?? 'postgres',
       useSsl: _parseBool(map['pg_use_ssl'], fallback: false),
     );

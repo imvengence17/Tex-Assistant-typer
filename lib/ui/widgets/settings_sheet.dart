@@ -92,7 +92,7 @@ class _SettingsSheetState extends State<SettingsSheet> {
     if (!mounted) return;
     setState(() {
       _testingPg = false;
-      _pgStatusMessage = error ?? 'Connected! Schema voxpilot_history ready.';
+      _pgStatusMessage = error ?? 'Connected! Schema tex_history ready.';
     });
   }
 
@@ -116,11 +116,11 @@ class _SettingsSheetState extends State<SettingsSheet> {
                   ),
                   const SizedBox(height: 6),
                   const Text(
-                    'VoxPilot stores settings and opt-in history locally in SQLite. '
+                    'Tex stores settings and opt-in history locally in SQLite. '
                     'Nothing is uploaded unless you explicitly enable PostgreSQL sync.',
                     style: TextStyle(
                       fontSize: 12.5,
-                      color: VoxPilotTheme.textSecondary,
+                      color: TexTheme.textSecondary,
                     ),
                   ),
                   const SizedBox(height: 14),
@@ -184,7 +184,7 @@ class _SettingsSheetState extends State<SettingsSheet> {
                     title: const Text('System-Wide Voice Typing'),
                     subtitle: const Text(
                       'Double-click the floating character or press '
-                      'Ctrl+Shift+Space (Windows), or use VoxPilot Voice Keyboard '
+                      'Ctrl+Shift+Space (Windows), or use Tex Voice Keyboard '
                       '(Android) to type into WhatsApp, YouTube, Chrome, or any app.',
                     ),
                     value: widget.settings.systemWideVoiceTyping,
@@ -237,7 +237,7 @@ class _SettingsSheetState extends State<SettingsSheet> {
                           : 'Disabled (local SQLite only)',
                       style: const TextStyle(
                         fontSize: 12,
-                        color: VoxPilotTheme.textSecondary,
+                        color: TexTheme.textSecondary,
                       ),
                     ),
                     children: [
@@ -310,7 +310,7 @@ class _SettingsSheetState extends State<SettingsSheet> {
                           _pgStatusMessage!,
                           style: const TextStyle(
                             fontSize: 12,
-                            color: VoxPilotTheme.textSecondary,
+                            color: TexTheme.textSecondary,
                           ),
                         ),
                         const SizedBox(height: 8),
@@ -330,7 +330,7 @@ class _SettingsSheetState extends State<SettingsSheet> {
                     title: const Text('System-Wide Voice Typing'),
                     subtitle: const Text(
                       'Double-click the floating character or press '
-                      'Ctrl+Shift+Space (Windows), or use VoxPilot Voice Keyboard '
+                      'Ctrl+Shift+Space (Windows), or use Tex Voice Keyboard '
                       '(Android) to type into WhatsApp, YouTube, Chrome, or any app.',
                     ),
                     value: widget.settings.systemWideVoiceTyping,
@@ -392,9 +392,9 @@ class _SettingsSheetState extends State<SettingsSheet> {
                           }
                         },
                         style: OutlinedButton.styleFrom(
-                          foregroundColor: VoxPilotTheme.recordingRed,
+                          foregroundColor: TexTheme.recordingRed,
                           side: const BorderSide(
-                            color: VoxPilotTheme.recordingRed,
+                            color: TexTheme.recordingRed,
                           ),
                         ),
                         icon: const Icon(Icons.delete_forever_rounded),
@@ -417,9 +417,9 @@ class _SettingsSheetState extends State<SettingsSheet> {
                           }
                         },
                         style: OutlinedButton.styleFrom(
-                          foregroundColor: VoxPilotTheme.recordingRed,
+                          foregroundColor: TexTheme.recordingRed,
                           side: const BorderSide(
-                            color: VoxPilotTheme.recordingRed,
+                            color: TexTheme.recordingRed,
                           ),
                         ),
                         icon: const Icon(Icons.history_toggle_off_rounded),

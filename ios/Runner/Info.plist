@@ -7,9 +7,9 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>VoxPilot</string>
+	<string>Tex</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>VoxPilot uses the microphone to capture your voice locally for offline-first transcription and assistant commands.</string>
+	<string>Tex uses the microphone to capture your voice locally for offline-first transcription and assistant commands.</string>
 	<key>LSApplicationQueriesSchemes</key>
 	<array>
 		<string>googlechrome</string>
@@ -23,7 +23,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>vox_pilot</string>
+	<string>tex</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>

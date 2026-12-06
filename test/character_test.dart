@@ -3,17 +3,17 @@ import 'dart:io';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:vox_pilot/ai/local_llm_service.dart';
-import 'package:vox_pilot/audio/audio_recorder_service.dart';
-import 'package:vox_pilot/character/character_asset_manager.dart';
-import 'package:vox_pilot/character/character_settings.dart';
-import 'package:vox_pilot/character/character_state.dart';
-import 'package:vox_pilot/character/character_state_manager.dart';
-import 'package:vox_pilot/character/character_voice_service.dart';
-import 'package:vox_pilot/platform/connectivity_service.dart';
-import 'package:vox_pilot/settings/app_settings.dart';
-import 'package:vox_pilot/speech/whisper_speech_service.dart';
-import 'package:vox_pilot/storage/local_database_service.dart';
+import 'package:tex/ai/local_llm_service.dart';
+import 'package:tex/audio/audio_recorder_service.dart';
+import 'package:tex/character/character_asset_manager.dart';
+import 'package:tex/character/character_settings.dart';
+import 'package:tex/character/character_state.dart';
+import 'package:tex/character/character_state_manager.dart';
+import 'package:tex/character/character_voice_service.dart';
+import 'package:tex/platform/connectivity_service.dart';
+import 'package:tex/settings/app_settings.dart';
+import 'package:tex/speech/whisper_speech_service.dart';
+import 'package:tex/storage/local_database_service.dart';
 
 class _FakeConnectivity extends ConnectivityService {
   bool online = true;

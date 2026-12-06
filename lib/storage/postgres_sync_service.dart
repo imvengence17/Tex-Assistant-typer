@@ -35,7 +35,7 @@ class LivePostgresConnector implements PostgresConnector {
     final conn = await _open(config, password);
     try {
       await conn.execute('''
-        CREATE TABLE IF NOT EXISTS voxpilot_history (
+        CREATE TABLE IF NOT EXISTS tex_history (
           id TEXT PRIMARY KEY,
           mode TEXT NOT NULL,
           intent TEXT NOT NULL,
@@ -59,7 +59,7 @@ class LivePostgresConnector implements PostgresConnector {
     final conn = await _open(config, password);
     try {
       await conn.execute('''
-        CREATE TABLE IF NOT EXISTS voxpilot_history (
+        CREATE TABLE IF NOT EXISTS tex_history (
           id TEXT PRIMARY KEY,
           mode TEXT NOT NULL,
           intent TEXT NOT NULL,
@@ -73,7 +73,7 @@ class LivePostgresConnector implements PostgresConnector {
       for (final entry in entries) {
         await conn.execute(
           Sql.named('''
-            INSERT INTO voxpilot_history (
+            INSERT INTO tex_history (
               id, mode, intent, raw_transcript, output_text, created_at
             ) VALUES (
               @id, @mode, @intent, @raw, @output, @created_at

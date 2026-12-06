@@ -1,4 +1,4 @@
-/// Visual and behavioral states of the VoxPilot floating character companion.
+/// Visual and behavioral states of the Tex floating character companion.
 enum CharacterState {
   idle('Idle'),
   listening('Listening'),

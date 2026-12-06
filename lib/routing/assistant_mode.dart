@@ -1,4 +1,4 @@
-/// Represents the active interaction mode of VoxPilot.
+/// Represents the active interaction mode of Tex.
 enum AssistantMode {
   dictation(
     label: 'Dictation',

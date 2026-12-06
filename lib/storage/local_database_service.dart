@@ -39,7 +39,7 @@ class LocalDatabaseService {
       dbPath = _dbPathOverride;
     } else {
       final supportDir = await getApplicationSupportDirectory();
-      dbPath = '${supportDir.path}${Platform.pathSeparator}vox_pilot.db';
+      dbPath = '${supportDir.path}${Platform.pathSeparator}tex.db';
     }
 
     _db = await factory.openDatabase(

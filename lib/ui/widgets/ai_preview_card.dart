@@ -35,7 +35,7 @@ class AiPreviewCard extends StatelessWidget {
                 const Icon(
                   Icons.auto_awesome_rounded,
                   size: 18,
-                  color: VoxPilotTheme.accent,
+                  color: TexTheme.accent,
                 ),
                 const SizedBox(width: 8),
                 Expanded(
@@ -64,9 +64,9 @@ class AiPreviewCard extends StatelessWidget {
             Container(
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
-                color: VoxPilotTheme.surfaceElevated,
+                color: TexTheme.surfaceElevated,
                 borderRadius: BorderRadius.circular(12),
-                border: Border.all(color: VoxPilotTheme.border),
+                border: Border.all(color: TexTheme.border),
               ),
               child: SelectableText(
                 previewText.isEmpty && isGenerating

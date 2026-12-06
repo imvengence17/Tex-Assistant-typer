@@ -119,7 +119,7 @@ bool FlutterWindow::OnCreate() {
 void FlutterWindow::SetupPlatformChannel() {
   platform_channel_ =
       std::make_unique<flutter::MethodChannel<flutter::EncodableValue>>(
-          flutter_controller_->engine()->messenger(), "com.voxpilot/platform",
+          flutter_controller_->engine()->messenger(), "com.tex/platform",
           &flutter::StandardMethodCodec::GetInstance());
 
   platform_channel_->SetMethodCallHandler(
@@ -250,7 +250,7 @@ void FlutterWindow::SetupCharacterChannel() {
   character_window_ = std::make_unique<CharacterOverlayWindow>();
   character_channel_ =
       std::make_unique<flutter::MethodChannel<flutter::EncodableValue>>(
-          flutter_controller_->engine()->messenger(), "com.voxpilot/character",
+          flutter_controller_->engine()->messenger(), "com.tex/character",
           &flutter::StandardMethodCodec::GetInstance());
 
   character_window_->SetCallbacks(

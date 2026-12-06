@@ -1,9 +1,9 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vox_pilot/ai/ai_status.dart';
-import 'package:vox_pilot/ai/local_llm_service.dart';
-import 'package:vox_pilot/ai/prompt_manager.dart';
+import 'package:tex/ai/ai_status.dart';
+import 'package:tex/ai/local_llm_service.dart';
+import 'package:tex/ai/prompt_manager.dart';
 
 class _FakeLlmBackend implements LlmBackend {
   _FakeLlmBackend(this.tempDir);
@@ -43,7 +43,7 @@ void main() {
   late LocalLlmService service;
 
   setUp(() async {
-    tempDir = await Directory.systemTemp.createTemp('vox_pilot_llm_test_');
+    tempDir = await Directory.systemTemp.createTemp('tex_llm_test_');
     backend = _FakeLlmBackend(tempDir);
     service = LocalLlmService(backend: backend);
   });

@@ -40,7 +40,7 @@ class SpeechModelSheet extends StatelessWidget {
                     'Automatic tiering picks tiny.en on mobile and base.en on desktop.',
                     style: TextStyle(
                       fontSize: 12.5,
-                      color: VoxPilotTheme.textSecondary,
+                      color: TexTheme.textSecondary,
                     ),
                   ),
                   const SizedBox(height: 14),
@@ -58,9 +58,9 @@ class SpeechModelSheet extends StatelessWidget {
                     Container(
                       padding: const EdgeInsets.all(10),
                       decoration: BoxDecoration(
-                        color: VoxPilotTheme.surfaceElevated,
+                        color: TexTheme.surfaceElevated,
                         borderRadius: BorderRadius.circular(10),
-                        border: Border.all(color: VoxPilotTheme.border),
+                        border: Border.all(color: TexTheme.border),
                       ),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
@@ -70,7 +70,7 @@ class SpeechModelSheet extends StatelessWidget {
                             style: TextStyle(
                               fontSize: 11.5,
                               fontWeight: FontWeight.w600,
-                              color: VoxPilotTheme.textSecondary,
+                              color: TexTheme.textSecondary,
                             ),
                           ),
                           const SizedBox(height: 4),
@@ -88,7 +88,7 @@ class SpeechModelSheet extends StatelessWidget {
                       status.errorMessage!,
                       style: const TextStyle(
                         fontSize: 12.5,
-                        color: VoxPilotTheme.recordingRed,
+                        color: TexTheme.recordingRed,
                       ),
                     ),
                   ],
@@ -101,7 +101,7 @@ class SpeechModelSheet extends StatelessWidget {
                       textAlign: TextAlign.center,
                       style: const TextStyle(
                         fontSize: 12.5,
-                        color: VoxPilotTheme.textSecondary,
+                        color: TexTheme.textSecondary,
                       ),
                     ),
                   ] else if (status.isReady) ...[
@@ -110,9 +110,9 @@ class SpeechModelSheet extends StatelessWidget {
                           ? null
                           : speechService.deleteSelectedModel,
                       style: OutlinedButton.styleFrom(
-                        foregroundColor: VoxPilotTheme.recordingRed,
+                        foregroundColor: TexTheme.recordingRed,
                         side: const BorderSide(
-                          color: VoxPilotTheme.recordingRed,
+                          color: TexTheme.recordingRed,
                         ),
                       ),
                       icon: const Icon(Icons.delete_outline_rounded),
@@ -163,11 +163,11 @@ class _PresetTile extends StatelessWidget {
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(
           color: isSelected
-              ? VoxPilotTheme.accentSoft.withValues(alpha: 0.45)
-              : VoxPilotTheme.surfaceElevated,
+              ? TexTheme.accentSoft.withValues(alpha: 0.45)
+              : TexTheme.surfaceElevated,
           borderRadius: BorderRadius.circular(12),
           border: Border.all(
-            color: isSelected ? VoxPilotTheme.accent : VoxPilotTheme.border,
+            color: isSelected ? TexTheme.accent : TexTheme.border,
           ),
         ),
         child: Row(
@@ -177,8 +177,8 @@ class _PresetTile extends StatelessWidget {
                   ? Icons.radio_button_checked_rounded
                   : Icons.radio_button_unchecked_rounded,
               color: isSelected
-                  ? VoxPilotTheme.accent
-                  : VoxPilotTheme.textSecondary,
+                  ? TexTheme.accent
+                  : TexTheme.textSecondary,
               size: 20,
             ),
             const SizedBox(width: 12),
@@ -200,7 +200,7 @@ class _PresetTile extends StatelessWidget {
                         preset.approxSize,
                         style: const TextStyle(
                           fontSize: 12,
-                          color: VoxPilotTheme.textSecondary,
+                          color: TexTheme.textSecondary,
                         ),
                       ),
                     ],
@@ -210,7 +210,7 @@ class _PresetTile extends StatelessWidget {
                     preset.hardwareNote,
                     style: const TextStyle(
                       fontSize: 12,
-                      color: VoxPilotTheme.textSecondary,
+                      color: TexTheme.textSecondary,
                     ),
                   ),
                 ],

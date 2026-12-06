@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:vox_pilot/ai/prompt_manager.dart';
-import 'package:vox_pilot/routing/command_models.dart';
-import 'package:vox_pilot/routing/command_router.dart';
+import 'package:tex/ai/prompt_manager.dart';
+import 'package:tex/routing/command_models.dart';
+import 'package:tex/routing/command_router.dart';
 
 void main() {
   const router = CommandRouter();

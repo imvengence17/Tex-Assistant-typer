@@ -44,7 +44,7 @@ class PromptManager {
 
   String systemPromptFor(TextTransformTask task) {
     const baseRule =
-        'You are VoxPilot, an offline writing assistant. '
+        'You are Tex, an offline writing assistant. '
         'Preserve the original meaning strictly. Do not invent facts, names, '
         'or details that are not present in the input. '
         'Return only the resulting text without explanations or markdown wrappers.';
@@ -67,7 +67,7 @@ class PromptManager {
         '$baseRule Summarize the text clearly and concisely, capturing only '
             'the facts stated in the input.',
       TextTransformTask.answerQuestion =>
-        'You are VoxPilot, an offline local AI assistant. Answer the user\'s '
+        'You are Tex, an offline local AI assistant. Answer the user\'s '
             'question clearly and concisely in written form. If you are unsure '
             'or need live/real-time information you do not have offline, state '
             'that honestly instead of guessing or inventing facts.',

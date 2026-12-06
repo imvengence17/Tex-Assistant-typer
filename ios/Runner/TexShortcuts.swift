@@ -2,10 +2,10 @@ import Foundation
 import AppIntents
 
 @available(iOS 16.0, *)
-struct OpenVoxPilotDictationIntent: AppIntent {
-  static var title: LocalizedStringResource = "Start VoxPilot Dictation"
+struct OpenTexDictationIntent: AppIntent {
+  static var title: LocalizedStringResource = "Start Tex Dictation"
   static var description = IntentDescription(
-    "Opens VoxPilot for local-first offline voice dictation."
+    "Opens Tex for local-first offline voice dictation."
   )
   static var openAppWhenRun: Bool = true
 
@@ -15,15 +15,15 @@ struct OpenVoxPilotDictationIntent: AppIntent {
 }
 
 @available(iOS 16.0, *)
-struct VoxPilotShortcuts: AppShortcutsProvider {
+struct TexShortcuts: AppShortcutsProvider {
   static var appShortcuts: [AppShortcut] {
     AppShortcut(
-      intent: OpenVoxPilotDictationIntent(),
+      intent: OpenTexDictationIntent(),
       phrases: [
         "Start dictation in \(.applicationName)",
         "Open \(.applicationName)"
       ],
-      shortTitle: "VoxPilot Dictation",
+      shortTitle: "Tex Dictation",
       systemImageName: "mic.fill"
     )
   }

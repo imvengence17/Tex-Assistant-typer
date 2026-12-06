@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:vox_pilot/settings/app_settings.dart';
-import 'package:vox_pilot/storage/history_models.dart';
-import 'package:vox_pilot/storage/local_database_service.dart';
-import 'package:vox_pilot/storage/postgres_sync_service.dart';
+import 'package:tex/settings/app_settings.dart';
+import 'package:tex/storage/history_models.dart';
+import 'package:tex/storage/local_database_service.dart';
+import 'package:tex/storage/postgres_sync_service.dart';
 
 class _FakePostgresConnector implements PostgresConnector {
   bool schemaCreated = false;
@@ -82,7 +82,7 @@ void main() {
       enabled: true,
       host: 'localhost',
       port: 5432,
-      database: 'voxpilot',
+      database: 'tex',
       username: 'postgres',
     );
     final entry = HistoryEntry(
